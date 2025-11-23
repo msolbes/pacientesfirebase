@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "711010308680",
+    "project_id": "conexion-realtime-databa-1870b",
+    "storage_bucket": "conexion-realtime-databa-1870b.firebasestorage.app",
+    "firebase_url": "https://conexion-realtime-databa-1870b-default-rtdb.europe-west1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711010308680:android:f378c66056210b26a4fe7d",
+        "android_client_info": {
+          "package_name": "us.mastersalud.pacientesfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbxhWme8lP_jPO_Dp9S-D4GLOwARxHEs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
